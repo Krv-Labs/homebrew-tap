@@ -7,8 +7,8 @@ class Topos < Formula
   # No explicit `version`: Homebrew scans it from the release tag in the URL
   # (Version::UrlParser for `releases/download/<tag>/`, brew >= 6.0.14). An
   # explicit stanza duplicates that and fails `brew audit` in tap CI.
-  url "https://github.com/Krv-Labs/topos/releases/download/v0.16.0/topos-macos-arm64"
-  sha256 "ed3ada05cc0dc2d6f4c0de51fc3d9233ec360d9b6343c8658ebf986486661e97"
+  url "https://github.com/Krv-Labs/topos/releases/download/v0.17.0/topos-macos-arm64"
+  sha256 "dc73cb88f7db74df17d37232eaa42f8e42dcc646e7149616bb0b1ab26df6589f"
   license "BSD-3-Clause"
 
   livecheck do
@@ -23,12 +23,12 @@ class Topos < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/Krv-Labs/topos/releases/download/v0.16.0/topos-linux-amd64"
-      sha256 "fb568baeaf235d541e8348bc572218dd5c9a4cd5d0ea6222052eb622e4f332df"
+      url "https://github.com/Krv-Labs/topos/releases/download/v0.17.0/topos-linux-amd64"
+      sha256 "628ebf840452b3ce84b2a95d80a3102c4aef67179230e50a59bb0fe2f2c9ad15"
     end
     on_arm do
-      url "https://github.com/Krv-Labs/topos/releases/download/v0.16.0/topos-linux-arm64"
-      sha256 "72b1385ec9e88f1d3767ebe6e8b2f64243ec59826547d930cc9b99c89e25b6aa"
+      url "https://github.com/Krv-Labs/topos/releases/download/v0.17.0/topos-linux-arm64"
+      sha256 "890c8359c84d875602098f685b1845f2aade26e2faff105ecb50e3b55608a028"
     end
   end
 
